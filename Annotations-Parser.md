@@ -1,16 +1,16 @@
-This module parses all anutations used in the project and prepares them for execution by the Frameowrk.
+This module parses all annotations used in the project and prepares them for execution by the Framework.
 They are parsed and put in three configuration files:
 *     Config/router.conf
 *     Config/requestType.conf
 *     Config/authorize.conf
 
-Every annutation is defined by its "path".
+Every annotation is defined by its "path".
 
 Path consists of Area (if used), Controller, Action.
 
 ***
 
-### Suported Anutations:
+### Supported Annotations:
 @POST – the method can be called only on POST
 
 @PUT – the method can be called only on PUT
@@ -26,11 +26,10 @@ Path consists of Area (if used), Controller, Action.
 @Admin – the method is not called if the user is not logged and is not administrator
 
 
-### Example:
-
-   `/**  
-     * @return View  
-     * @@Authorize  
-     * @@Route(profile/profile/init)  
-     */  
-    public function profile(){} `
+### Example
+>      /**
+>      * @return View  
+>      * @@Authorize  
+>      * @@Route(profile/profile/init)  
+>      */  
+>     public function profile(){}
