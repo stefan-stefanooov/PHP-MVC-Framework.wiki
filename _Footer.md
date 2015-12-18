@@ -1,2 +1,3 @@
-by **Stefan Stefanov**,
+by **Stefan Stefanov**
+
 email: stefan.stefanooov@gmail.com
